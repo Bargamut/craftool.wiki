@@ -9,4 +9,4 @@
 
 [Функции проекта](https://github.com/Bargamut/craftool/wiki/Функции)
 
-[Данные](https://github.com/Bargamut/craftool/wiki/Данные)
+[Данные](https://github.com/Bargamut/craftool/wiki/Данные-и-экраны)
