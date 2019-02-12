@@ -4,3 +4,5 @@
 * React
 * Mocha
 * NoSQL
+
+[Цели проекта](https://github.com/Bargamut/craftool/wiki/Цели)
