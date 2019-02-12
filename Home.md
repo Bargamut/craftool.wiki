@@ -42,6 +42,8 @@
 1. планировки закупок необходимого материала
 
 # Инструменты реализации
-* PHP
-* PDO (+Medoo?)
-* MySQL
+* Node.js
+* Webpack
+* React
+* Mocha
+* NoSQL
