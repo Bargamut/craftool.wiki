@@ -1,7 +1,8 @@
 Опытный проект для практики в инструментах:
-* Node.js
-* Webpack
-* React
+* Node.js 10
+* Webpack 4
+* Babel 7
+* React 16
 * Mocha
 * NoSQL
 
@@ -9,4 +10,4 @@
 
 [Функции проекта](https://github.com/Bargamut/craftool/wiki/Функции)
 
-[Данные](https://github.com/Bargamut/craftool/wiki/Данные-и-экраны)
+[Данные и экраны](https://github.com/Bargamut/craftool/wiki/Данные-и-экраны)
